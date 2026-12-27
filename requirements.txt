@@ -1,6 +1,6 @@
-gradio
-pandas
-joblib
-scikit-learn
-matplotlib
-seaborn
+gradio>=6.0
+joblib>=1.4
+matplotlib>=3.9
+pandas>=2.2
+scikit-learn==1.9.1  # Must match the version that saved the model
+seaborn>=0.13
